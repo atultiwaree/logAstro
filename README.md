@@ -32,3 +32,5 @@ A React Native mobile app that allows users to view daily horoscopes for their s
 ```bash
 git clone https://github.com/atultiwaree/logastro.git
 cd logastro
+npm run android
+npm run dev
