@@ -1,0 +1,19 @@
+{
+  "logastro": {
+    "common_appName": {
+      "full": "React Native LogAstro",
+      "initials": "RNB"
+    },
+    "common_error": "Oops! Something went wrong.",
+    "screen_example": {
+      "hello_user": "Hi, my name is {{name}}",
+      "title": "Welcome to $t(common_appName.full)",
+      "description": "LogAstro allows you to view your daily horoscope and record your thoughts in a text or audio journal. It also provides helpful tips and inspiration to make your day better. You can safely track your feelings and experiences over time."
+    },
+    "error_boundary": {
+      "title": "Oops! Something went wrong.",
+      "description": "We are sorry for the inconvenience. Please try again later.",
+      "cta": "Reload the screen"
+    }
+  }
+}
